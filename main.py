@@ -6,6 +6,8 @@ Writes one first-person elevator excuse (<=160 characters) to
 """
 import os
 
+# Angle: the elevator rations its notification-free silence; the petty
+# detail is the two phones, the late punchline is the forgotten face.
 LINE = (
     "I stopped between floors because no notifications reach me, "
     "and for once the man with two phones looked up and remembered "
